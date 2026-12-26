@@ -9,6 +9,12 @@ public class titulo {
     private int TotalDeAvaliacoes;
     private int DuracaoEmMinutos;
 
+    public titulo(String nomenclatura, int AnoDelancamento){
+        this.setNomenclatura(nomenclatura);
+        this.setAnoDeLancamento(AnoDelancamento);
+
+    }
+
     public double getSomaAvaliacao(){
         return SomaAvaliacao;
     }

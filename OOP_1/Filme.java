@@ -9,6 +9,19 @@ public class Filme extends titulo implements classificavel{
 
     private String diretor;
 
+
+    //Inicializando o construtor da classe:
+
+    //CARACTERÍSTICAS:
+
+    //O CONSTRUTOR É PÚBLICO E TEM O MESMO NOME DA CLASSE A QUE ELE PERTENCE E NÃO TEM VALOR DE RETORNO
+
+
+    public Filme(String nomenclatura, int AnoDelancamento){
+        super(nomenclatura, AnoDelancamento);
+
+    }
+
     public String getDiretor(){
         return diretor;
     }

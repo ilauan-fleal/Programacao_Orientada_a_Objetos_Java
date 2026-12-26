@@ -6,7 +6,14 @@ public class Serie extends titulo {
     private int episodiosPorTemporada;
     private int minutosPorEpisodio;
 
+    public Serie(String nomenclatura, int AnoDelancamento){
+        super(nomenclatura, AnoDelancamento);
+
+    }
+    
     //Funções para inserção de valores:
+
+
 
     public void setTemporada(int temporada){
         this.temporada = temporada;

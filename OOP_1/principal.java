@@ -6,9 +6,9 @@ public class principal {
     public static void main(String[] args) {
 
 
-        Filme meuFilme = new Filme();
-        meuFilme.setNomenclatura("Delta");
-        meuFilme.setAnoDeLancamento(1987);
+        Filme meuFilme = new Filme("Alpha", 2000);
+        //meuFilme.setNomenclatura("Delta");
+        //meuFilme.setAnoDeLancamento(1987);
         meuFilme.setDuracaoEmMinutos(360);
         meuFilme.exibeFichaTecnica();
         meuFilme.Avalia(7);
@@ -18,15 +18,15 @@ public class principal {
         System.out.println("Obtenção de média: " + meuFilme.pegarMedia());
 
 
-        Serie lost = new Serie();
+        Serie lost = new Serie("Lost", 2019);
         lost.setTemporada(10);
         lost.setEpisodiosPorTemporada(20);
         lost.setminutosPorEpisodio(30);
         System.out.println("A duração da série é: " + lost.getDuracaoEmMinutos());
 
 
-        Filme outroFilme = new Filme();
-        outroFilme.setNomenclatura("Alpha");
+        Filme outroFilme = new Filme("Beta", 2001);
+        //outroFilme.setNomenclatura("Alpha");
         outroFilme.setAnoDeLancamento(1997);
         outroFilme.setDuracaoEmMinutos(400);
        
@@ -53,9 +53,9 @@ public class principal {
         episodio.setTotalVisualizacoes(300);
         filtro.filtra(episodio);
 
-        Filme filmeMisterioso = new Filme();
+        Filme filmeMisterioso = new Filme("Gama", 2020);
         filmeMisterioso.setDuracaoEmMinutos(180);
-        filmeMisterioso.setNomenclatura("Sigma");
+        //filmeMisterioso.setNomenclatura("Sigma");
         filmeMisterioso.setAnoDeLancamento(2004);
         filmeMisterioso.Avalia(10);
 
