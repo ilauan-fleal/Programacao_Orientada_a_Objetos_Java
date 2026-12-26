@@ -20,9 +20,19 @@ public class Filme extends titulo implements classificavel{
     }
 
     @Override
+    
     public int getClassificacao(){
         return (int) pegarMedia() / 2;
     }
+
+    @Override
+
+    public String toString(){
+
+        return "Filme: " + this.getNomenclatura() + " ( " + this.getAnoDeLancamento() + " ) ";
+
+    }
+
 
     
 

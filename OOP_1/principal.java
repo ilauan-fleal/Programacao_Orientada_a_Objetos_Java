@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 
 
 public class principal {
@@ -51,6 +52,26 @@ public class principal {
         episodio.setSerie(lost);
         episodio.setTotalVisualizacoes(300);
         filtro.filtra(episodio);
+
+        Filme filmeMisterioso = new Filme();
+        filmeMisterioso.setDuracaoEmMinutos(180);
+        filmeMisterioso.setNomenclatura("Sigma");
+        filmeMisterioso.setAnoDeLancamento(2004);
+        filmeMisterioso.Avalia(10);
+
+        ArrayList<Filme> ListaDeFilmes = new ArrayList<>();
+        ListaDeFilmes.add(meuFilme);
+        ListaDeFilmes.add(filmeMisterioso);
+        ListaDeFilmes.add(outroFilme);
+        System.out.println("Tamanho da lista: " + ListaDeFilmes.size());
+        System.out.println("Primeiro filme: " + ListaDeFilmes.get(0).getNomenclatura());
+        System.out.println(ListaDeFilmes); 
+
+       
+
+
+
+
 
 
 
