@@ -11,9 +11,9 @@ public class principal {
         //meuFilme.setAnoDeLancamento(1987);
         meuFilme.setDuracaoEmMinutos(360);
         meuFilme.exibeFichaTecnica();
-        meuFilme.Avalia(7);
-        meuFilme.Avalia(7);
-        meuFilme.Avalia(7);
+        meuFilme.Avalia(7.00);
+        meuFilme.Avalia(7.00);
+        meuFilme.Avalia(7.00);
         System.out.println("O total de avaliações obtidas: " + meuFilme.getTotalDeAvaliacoes());
         System.out.println("Obtenção de média: " + meuFilme.pegarMedia());
 
@@ -22,6 +22,9 @@ public class principal {
         lost.setTemporada(10);
         lost.setEpisodiosPorTemporada(20);
         lost.setminutosPorEpisodio(30);
+        lost.Avalia(8.00);
+        lost.Avalia(9.00);
+        lost.Avalia(7.00);
         System.out.println("A duração da série é: " + lost.getDuracaoEmMinutos());
 
 
@@ -31,9 +34,9 @@ public class principal {
         outroFilme.setDuracaoEmMinutos(400);
        
         outroFilme.exibeFichaTecnica();
-        outroFilme.Avalia(7);
-        outroFilme.Avalia(7);
-        outroFilme.Avalia(7);
+        outroFilme.Avalia(7.00);
+        outroFilme.Avalia(7.00);
+        outroFilme.Avalia(7.00);
 
 
 
