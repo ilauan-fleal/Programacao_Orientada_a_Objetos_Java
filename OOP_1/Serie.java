@@ -58,5 +58,10 @@ public class Serie extends titulo {
         return temporada * episodiosPorTemporada * minutosPorEpisodio;
     }
 
+    @Override
+    public String toString(){
+        return "Série" + this.getNomenclatura() + "(" + this.getAnoDeLancamento() + ")"; 
+    }
+
 
 }

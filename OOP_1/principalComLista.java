@@ -1,4 +1,6 @@
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Comparator;
 
 public class principalComLista{
     public static void main(String[] args) {
@@ -27,6 +29,22 @@ public class principalComLista{
                 System.out.println("A classificação: " + filme.getClassificacao());
             }
         }
+
+        ArrayList<String> buscaPorArtista = new ArrayList<>();
+        buscaPorArtista.add("Artista C");
+        buscaPorArtista.add("Artista B");
+        buscaPorArtista.add("Artista A"); 
+        System.out.println(buscaPorArtista);   
+        Collections.sort(buscaPorArtista);
+        System.out.println("Depois da ordenação:");
+        System.out.println(buscaPorArtista);
+        System.out.println("Lista de títulos ordenados:");
+        Collections.sort(ListaDeFilmes);
+        System.out.println(ListaDeFilmes);
+        ListaDeFilmes.sort(Comparator.comparing(titulo::getAnoDeLancamento));
+        System.out.println("Agora, será observada a ordenação por ano de lançamento:\n");
+        System.out.println(ListaDeFilmes);
+    
     }
     
 

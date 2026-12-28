@@ -1,6 +1,6 @@
 
 
-public class titulo {
+public class titulo implements Comparable<titulo>{
 
     private  String nomenclatura;
     private int AnoDelancamento;
@@ -83,4 +83,14 @@ public class titulo {
         return SomaAvaliacao/TotalDeAvaliacoes;
         
     }
+
+
+    @Override
+    public int compareTo(titulo outro){
+
+        return this.getNomenclatura().compareTo(outro.getNomenclatura()); 
+    
+    }
+
+
 }
