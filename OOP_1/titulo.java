@@ -1,8 +1,10 @@
-
+import com.google.gson.annotations.*;
 
 public class titulo implements Comparable<titulo>{
 
+    @SerializedName("Title")
     private  String nomenclatura;
+    @SerializedName("Year")
     private int AnoDelancamento;
     private boolean IncluidoNoPlano;
     private double SomaAvaliacao;
@@ -12,6 +14,16 @@ public class titulo implements Comparable<titulo>{
     public titulo(String nomenclatura, int AnoDelancamento){
         this.setNomenclatura(nomenclatura);
         this.setAnoDeLancamento(AnoDelancamento);
+
+    }
+
+
+    public titulo(tituloOmdb meuTituloOmdb){
+        this.setNomenclatura(meuTituloOmdb.title());
+        this.setAnoDeLancamento(Integer.valueOf(meuTituloOmdb.year()));
+        this.setDuracaoEmMinutos(Integer.valueOf(meuTituloOmdb.runtime().substring(0,2)));
+
+
 
     }
 
@@ -90,6 +102,12 @@ public class titulo implements Comparable<titulo>{
 
         return this.getNomenclatura().compareTo(outro.getNomenclatura()); 
     
+    }
+
+    @Override
+
+    public String toString(){
+        return "nomenclatura=" + nomenclatura + '\'' + " ano de lançamento: " + AnoDelancamento + "," + DuracaoEmMinutos;
     }
 
 

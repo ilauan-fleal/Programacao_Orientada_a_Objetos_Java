@@ -2,6 +2,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 
+
 public class principalComLista{
     public static void main(String[] args) {
 
@@ -13,7 +14,7 @@ public class principalComLista{
         filmeMisterioso.Avalia(7.00);
         Serie lost = new Serie("Lost", 2019);
         lost.Avalia(9.00);
-
+        
 
         ArrayList<titulo> ListaDeFilmes = new ArrayList<>();
         ListaDeFilmes.add(meuFilme);
